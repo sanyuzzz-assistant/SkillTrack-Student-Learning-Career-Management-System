@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>SkillTrack</title>
+    <!--Bootstrap CSS-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">     
+  
+  <!--Custom CSS-->
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  
+</head>
+<body>
+     <!--Navbar-->
+    <nav class="navbar navbar-expand-lg navbar-dark"
+    style="background-color: #00BFFF">
+
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="/">SkillTrack</a>
+
+        <div class="navbar-nav ms-auto flex-row">
+                <a class="nav-link px-3" href="/">Home</a>
+                <a class="nav-link px-3" href="/about">About</a>
+                <a class="nav-link px-3" href="/">Login</a>
+                <a class="nav-link px-3" href="/">Register</a>
+            </div>
+        </div>
+    </nav>       
+    
+    <div class="container mt-5 text-center">
+
+        <h1>About SkillTrack</h1>
+
+        <p>
+            SkillTrack is a student learning and career
+            management system.
+        </p>
+        
+        <p>
+            It helps stuents manage their courses, skills,
+            assignments and career opportunities.
+        </p>
+    </div>        
+</body>
+</html>
