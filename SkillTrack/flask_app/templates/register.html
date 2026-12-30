@@ -35,35 +35,42 @@
 
     <h2 class="text-center">Create Your Account</h2>
 
-    <form method="POST" action="/register">
+   
+<form method="POST" action="/register">
 
-        <label>Full Name</label>
-        <input type="text" class="form-control mb-3"
-        placeholder="Enter ypur full name">
+    <label>Full Name</label>
+    <input type="text" name="full_name"
+    class="form-control mb-3"
+    placeholder="Enter your full name" required>
 
-        <label>Email</label>
-        <input type="email" name="email" class="form-control" required>
+    <label>Email</label>
+    <input type="email" name="email"
+    class="form-control mb-3" required>
 
-        <label>Username</label>
-        <input type="text" name="username" class="form-control" required>
+    <label>Username</label>
+    <input type="text" name="username"
+    class="form-control mb-3" required>
 
-        <label>Password</label>
-        <input type="password" name="password" class="form-control" required>
+    <label>Password</label>
+    <input type="password" name="password"
+    class="form-control mb-3" required>
 
-         <label>Confirm Password</label>
-        <input type="text" class="form-control mb-3"
-        placeholder="Confirm Password">
+    <label>Confirm Password</label>
+    <input type="password" name="confirm_password"
+    class="form-control mb-3" required>
 
-         <label>Student Role</label>
-         <select class="form-select-mb-3">
-            <option>Student</option>
-            <option>Recruiter</option>
-         </select>
-         <br><br>
-         
-         <button type="submit" class="btn btn-primary w-100">Register</button>
+    <label>Student Role</label>
+    <select name="role" class="form-select mb-3">
+        <option value="Student">Student</option>
+        <option value="Recruiter">Recruiter</option>
+    </select>
 
-        </form>
+    <button type="submit" class="btn btn-primary w-100">
+        Register
+    </button>
+
+</form>
+
         
     </div>      
 
